@@ -1,0 +1,24 @@
+# Hasil kerja (dibuat ulang setiap render)
+out/*
+blender/out/
+blender/data/
+__pycache__/
+*.blend1
+
+# Rekaman suara yang sudah jadi ikut disimpan (per video: out/<nama>/voice/ dan lines.json), supaya suara yang sudah
+# disetujui tidak perlu dibuat ulang. Video latihan pun bisa dibuat tanpa kunci Google.
+!out/*/
+out/*/*
+!out/*/voice/
+!out/*/lines.json
+out/voice-cache/
+
+# Kunci dan rahasia: JANGAN PERNAH disimpan ke Git
+.local/
+.env
+*.key
+*-key.txt
+# berkas sistem Mac/Windows
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,34 @@
+[
+ {
+  "n": 1,
+  "who": "dimas",
+  "text": "Bu, ada baterai jam?",
+  "caption": "Bu, ada baterai jam?",
+  "wav": "out/latihan01/voice/01-dimas.wav",
+  "dur": 1.608
+ },
+ {
+  "n": 2,
+  "who": "ratna",
+  "text": "Habis, Mas. Bentar, saya catat dulu.",
+  "caption": "Habis, Mas. Bentar, saya catat dulu.",
+  "wav": "out/latihan01/voice/02-ratna.wav",
+  "dur": 2.883
+ },
+ {
+  "n": 3,
+  "who": "dimas",
+  "text": "Lho, yang nggak ada kok malah dicatat?",
+  "caption": "Lho, yang nggak ada kok malah dicatat?",
+  "wav": "out/latihan01/voice/03-dimas.wav",
+  "dur": 1.994
+ },
+ {
+  "n": 4,
+  "who": "ratna",
+  "text": "Yang sering dicari tapi nggak ada, itu yang besok saya beli buat stok.",
+  "caption": "Yang sering dicari tapi nggak ada, itu yang besok saya beli buat stok.",
+  "wav": "out/latihan01/voice/04-ratna.wav",
+  "dur": 3.762
+ }
+]
